@@ -42,7 +42,7 @@ export function searchMetadata(){
           {tag:'meta',attrs:{name:'twitter:card',content:'summary_large_image'}},
           {tag:'script',attrs:{type:'application/ld+json'},children:JSON.stringify({'@context':'https://schema.org','@graph':graph})}
         ]
-        const verification=process.env.GOOGLE_SITE_VERIFICATION
+        const verification=process.env.GOOGLE_SITE_VERIFICATION || 'seVDMU8ftfLdJkVmn9_Tx418XveBBy_1Tk9cFlS_N_o'
         if(home && verification){
           if(!/^[a-zA-Z0-9_-]+$/.test(verification))throw Error('Use only the Search Console verification token')
           tags.push({tag:'meta',attrs:{name:'google-site-verification',content:verification}})
