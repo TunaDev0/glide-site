@@ -18,7 +18,7 @@
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="825">
   <meta name="twitter:card" content="summary_large_image">
-  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@id":"https://tunadev0.github.io/glide-site/#website","@type":"WebSite","name":"Glide","url":"https://tunadev0.github.io/glide-site/","inLanguage":"en"},{"@id":"https://tunadev0.github.io/glide-site/#app","@type":"SoftwareApplication","name":"Glide","url":"https://tunadev0.github.io/glide-site/","applicationCategory":"UtilitiesApplication","operatingSystem":["macOS 12 or later","Windows 10 x64","Windows 11 x64"],"description":"Open-source software for sharing a mouse, keyboard and text clipboard across up to three computers on a local network.","downloadUrl":["https://github.com/TunaDev0/Glide/releases/latest/download/Glide.dmg","https://github.com/TunaDev0/Glide/releases/download/v1.5.0/Glide-Setup.exe"],"releaseNotes":"https://github.com/TunaDev0/Glide/releases/latest","license":"https://github.com/TunaDev0/Glide/blob/main/LICENSE","sameAs":"https://github.com/TunaDev0/Glide","screenshot":"https://tunadev0.github.io/glide-site/assets/app-ready.png","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}},{"@id":"https://tunadev0.github.io/glide-site/#page","@type":"WebPage","url":"https://tunadev0.github.io/glide-site/","name":"Glide | Share one mouse and keyboard across Mac and Windows","description":"Use one mouse, keyboard and text clipboard on up to three computers over your local network. Free beta for macOS 12+ and Windows 10/11 x64. No account required.","inLanguage":"en","isPartOf":{"@id":"https://tunadev0.github.io/glide-site/#website"},"about":{"@id":"https://tunadev0.github.io/glide-site/#app"},"mainEntity":{"@id":"https://tunadev0.github.io/glide-site/#app"}}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@id":"https://tunadev0.github.io/glide-site/#website","@type":"WebSite","name":"Glide","url":"https://tunadev0.github.io/glide-site/","inLanguage":"en"},{"@id":"https://tunadev0.github.io/glide-site/#app","@type":"SoftwareApplication","name":"Glide","url":"https://tunadev0.github.io/glide-site/","applicationCategory":"UtilitiesApplication","operatingSystem":["macOS 12 or later","Windows 10 x64","Windows 11 x64"],"description":"Open-source software for sharing a mouse, keyboard and text clipboard across up to three computers on a local network.","downloadUrl":["https://github.com/TunaDev0/Glide/releases/latest/download/Glide.dmg","https://github.com/TunaDev0/Glide/releases/latest/download/Glide-Setup.exe"],"releaseNotes":"https://github.com/TunaDev0/Glide/releases/latest","license":"https://github.com/TunaDev0/Glide/blob/main/LICENSE","sameAs":"https://github.com/TunaDev0/Glide","screenshot":"https://tunadev0.github.io/glide-site/assets/app-ready.png","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}},{"@id":"https://tunadev0.github.io/glide-site/#page","@type":"WebPage","url":"https://tunadev0.github.io/glide-site/","name":"Glide | Share one mouse and keyboard across Mac and Windows","description":"Use one mouse, keyboard and text clipboard on up to three computers over your local network. Free beta for macOS 12+ and Windows 10/11 x64. No account required.","inLanguage":"en","isPartOf":{"@id":"https://tunadev0.github.io/glide-site/#website"},"about":{"@id":"https://tunadev0.github.io/glide-site/#app"},"mainEntity":{"@id":"https://tunadev0.github.io/glide-site/#app"}}]}</script>
   <meta name="google-site-verification" content="seVDMU8ftfLdJkVmn9_Tx418XveBBy_1Tk9cFlS_N_o">
   <script type="module" crossorigin src="./assets/index-DtfIg6vt.js"></script>
   <link rel="stylesheet" crossorigin href="./assets/style-BKklzsbg.css">
@@ -41,7 +41,7 @@
         <a class="ts-button" href="https://github.com/TunaDev0/Glide/releases/latest/download/Glide.dmg">
         <svg width="20" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.1 0c.2 2.8-2.1 5.4-4.9 5.5C12 3 14.2.3 17.1 0ZM21 8c-4.2 2.5-3.6 8.1.8 9.7-1 2.5-3 6.2-5.3 6.2-1.6 0-2.4-1-4.3-1-1.8 0-2.8 1-4.2 1C4.9 23.9 1.7 17.5 1.7 13c0-4 2.5-7.1 6-7.1 1.7 0 3.4 1.1 4.5 1.1s3-1.3 5-1.2C18.7 5.9 20 6.5 21 8Z"/></svg>
         Download for macOS</a>
-        <a class="ts-button windows-download" href="https://github.com/TunaDev0/Glide/releases/download/v1.5.0/Glide-Setup.exe">
+        <a class="ts-button windows-download" href="https://github.com/TunaDev0/Glide/releases/latest/download/Glide-Setup.exe">
           <svg width="18" height="18" viewBox="0 0 19 19" fill="currentColor" aria-hidden="true"><path d="M0 0h9v9H0zm10 0h9v9h-9zM0 10h9v9H0zm10 0h9v9h-9z"/></svg>
           Download for Windows</a>
       </div>
@@ -109,23 +109,21 @@
       <p class="security-note">Local-network software still handles sensitive input. Install Glide only on computers and networks you trust, and review the public source before deploying it widely.</p>
     </section>
 
-    <section class="section updates" aria-labelledby="updates-title">
+    <section class="section updates" id="updates" aria-labelledby="updates-title">
       <div class="section-copy">
-        <h2 id="updates-title">Signed updates, online or off.</h2>
-        <p>Release builds check GitHub for a newer signed manifest. A computer that already has the update can also relay it to paired computers. Both paths use the same signature verification and install only when the desk is idle.</p>
+        <h2 id="updates-title">You choose when to update.</h2>
+        <p>Glide checks for signed updates on GitHub and on paired computers. Starting with Glide 1.5.4, you decide when to download and when to restart.</p>
       </div>
       <div class="update-flow" aria-label="Glide update flow">
         <div class="lane">
-          <span>Online</span>
-          <strong>GitHub Releases</strong>
-          <p>Signed manifest → verified package → idle installation</p>
+          <strong>1. Download update</strong>
+          <p>When Glide finds a new version, choose <strong>Download update</strong> or <strong>Later</strong>. A paired computer can send the update even without internet access.</p>
         </div>
         <div class="lane">
-          <span>Offline</span>
-          <strong>Paired computers</strong>
-          <p>Verified package → TLS relay → the same idle installation</p>
+          <strong>2. Restart and update</strong>
+          <p>Glide tells you when the download is verified. Choose <strong>Restart and update</strong> to install it once your desk is idle. Only Glide restarts.</p>
         </div>
-        <p class="update-note">No background cloud controller. <a href="https://github.com/TunaDev0/Glide/blob/main/docs/UPDATES.md" hreflang="it">Read the update protocol (Italian)</a>.</p>
+        <p class="update-note">Chose <strong>Later</strong>? Resume either step in <strong>Settings → Updates and logs</strong>. <a href="https://github.com/TunaDev0/Glide/blob/main/docs/UPDATES.md" hreflang="it">Technical details (Italian)</a>.</p>
       </div>
     </section>
 
@@ -136,8 +134,8 @@
       <div class="beta-grid">
         <div class="platform-status">
           <dl>
-            <div><dt>macOS 12+</dt><dd><strong>Free public beta</strong> — universal app for Apple Silicon and Intel, with automatic GitHub and LAN updates.</dd></div>
-            <div><dt>Windows 10/11 x64</dt><dd><strong>Windows Public Beta</strong> — manual install. The installer is unsigned and may trigger Microsoft Defender SmartScreen.</dd></div>
+            <div><dt>macOS 12+</dt><dd><strong>Free public beta</strong> — universal app for Apple Silicon and Intel, with signed updates.</dd></div>
+            <div><dt>Windows 10/11 x64</dt><dd><strong>Windows Public Beta</strong> — the installer is unsigned and may trigger Microsoft Defender SmartScreen.</dd></div>
             <div><dt>Apple notarization</dt><dd><strong>Not included in this beta</strong> — the app is ad-hoc signed, and macOS may ask for privacy permissions again after updates.</dd></div>
           </dl>
         </div>
@@ -145,8 +143,8 @@
           <h3>Install on Windows</h3>
           <p>Check the installer against the published checksum. Run the setup, open Glide and name your PC.</p>
           <div class="download-links">
-            <a class="ts-button windows-download" href="https://github.com/TunaDev0/Glide/releases/download/v1.5.0/Glide-Setup.exe">Download Glide-Setup.exe</a>
-            <a href="https://github.com/TunaDev0/Glide/releases/download/v1.5.0/Glide-Setup.exe.sha256">Windows SHA-256</a>
+            <a class="ts-button windows-download" href="https://github.com/TunaDev0/Glide/releases/latest/download/Glide-Setup.exe">Download Glide-Setup.exe</a>
+            <a href="https://github.com/TunaDev0/Glide/releases/latest/download/Glide-Setup.exe.sha256">Windows SHA-256</a>
           </div>
           <h3>Install on a Mac</h3>
           <ol>
@@ -217,7 +215,7 @@
         <a class="ts-button" href="https://github.com/TunaDev0/Glide/releases/latest/download/Glide.dmg">
         <svg width="20" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.1 0c.2 2.8-2.1 5.4-4.9 5.5C12 3 14.2.3 17.1 0ZM21 8c-4.2 2.5-3.6 8.1.8 9.7-1 2.5-3 6.2-5.3 6.2-1.6 0-2.4-1-4.3-1-1.8 0-2.8 1-4.2 1C4.9 23.9 1.7 17.5 1.7 13c0-4 2.5-7.1 6-7.1 1.7 0 3.4 1.1 4.5 1.1s3-1.3 5-1.2C18.7 5.9 20 6.5 21 8Z"/></svg>
         Download for macOS</a>
-        <a class="ts-button windows-download" href="https://github.com/TunaDev0/Glide/releases/download/v1.5.0/Glide-Setup.exe">
+        <a class="ts-button windows-download" href="https://github.com/TunaDev0/Glide/releases/latest/download/Glide-Setup.exe">
           <svg width="18" height="18" viewBox="0 0 19 19" fill="currentColor" aria-hidden="true"><path d="M0 0h9v9H0zm10 0h9v9h-9zM0 10h9v9H0zm10 0h9v9h-9z"/></svg>
           Download for Windows</a>
       </div>
