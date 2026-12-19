@@ -23,7 +23,7 @@ export function searchMetadata(){
           {...app,'@type':'SoftwareApplication',name:'Glide',url:root,
             applicationCategory:'UtilitiesApplication',operatingSystem:['macOS 12 or later','Windows 10 x64','Windows 11 x64'],
             description:'Open-source software for sharing a mouse, keyboard and text clipboard across up to three computers on a local network.',
-            downloadUrl:[repo+'/releases/latest/download/Glide.dmg',repo+'/releases/download/v1.5.0/Glide-Setup.exe'],releaseNotes:repo+'/releases/latest',
+            downloadUrl:[repo+'/releases/latest/download/Glide.dmg',repo+'/releases/latest/download/Glide-Setup.exe'],releaseNotes:repo+'/releases/latest',
             license:repo+'/blob/main/LICENSE',sameAs:repo,screenshot:preview,
             isAccessibleForFree:true,offers:{'@type':'Offer',price:'0',priceCurrency:'USD'}},
           {'@id':url+'#page','@type':'WebPage',url,name:title,description,inLanguage:'en',

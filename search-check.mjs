@@ -21,6 +21,17 @@ try{
    const graph=JSON.parse(await page.locator('script[type="application/ld+json"]').textContent())['@graph']
    assert(graph.some(n=>n['@type']==='WebPage' && n.url===url))
    assert(graph.some(n=>n['@type']==='SoftwareApplication' && n.name==='Glide'))
+   if(url===root){
+     const latest='https://github.com/TunaDev0/Glide/releases/latest/download/'
+     const app=graph.find(n=>n['@type']==='SoftwareApplication')
+     for(const file of ['Glide.dmg','Glide-Setup.exe']){
+       assert(app.downloadUrl.includes(latest+file))
+       assert.equal(await page.locator('a[href="'+latest+file+'"]').count(),3)
+     }
+     assert.equal(await page.locator('a[href="'+latest+'Glide-Setup.exe.sha256"]').count(),1)
+     assert.equal(await page.locator('meta[name=google-site-verification]').count(),1)
+     assert.match(await page.locator('#updates').innerText(),/Restart and update/)
+   }
    if(url!==root)assert(graph.some(n=>n['@type']==='BreadcrumbList'))
    titles.add(await page.title())
    descriptions.add(await page.locator('meta[name=description]').getAttribute('content'))
