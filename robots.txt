@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tunadev0.github.io/glide-site/sitemap.xml
