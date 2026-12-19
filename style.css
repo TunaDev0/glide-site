@@ -153,3 +153,15 @@ h1{font-size:min(8vw,12vh,125px)}
 .compact .tile{height:47%}
 .digits{text-align:left}
 .digits:hover{color:white}
+
+.guides a{display:flex;justify-content:space-between;gap:18px;border-bottom:1px solid var(--line);padding:22px 0;font-size:clamp(18px,2vw,26px)}
+.guides span,.guide nav,.guide a:not(.ts-button),.beta-grid a:not(.ts-button),.update-note a{color:var(--mint)}
+.guide a:not(.ts-button),.beta-grid a:not(.ts-button),.update-note a{text-decoration:underline;text-underline-offset:4px}
+.guide{width:min(88%,760px);margin:7vh auto 12vh;font-size:clamp(17px,2vw,20px)}
+.guide h1{font-size:clamp(40px,6vw,78px);line-height:1.04;margin:22px 0 32px}
+.guide h2{font-size:clamp(28px,4vw,42px);line-height:1.12;margin:54px 0 20px}
+.guide ol{list-style:decimal;padding-left:1.4em}
+.guide p,.guide li{margin-bottom:20px;line-height:1.65}
+.guide li::marker{color:var(--mint)}
+.guide .fine,.guide nav{font-size:15px}
+.guide .ts-button{margin:28px 0 14px}

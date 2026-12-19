@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Software KVM vs hardware KVM vs remote desktop | Glide</title>
+  <meta name="description" content="Decide whether you need shared input, a shared monitor or a remote view of another computer. Compare three desk setups with concrete examples.">
+  <link rel="icon" href="../assets/icon.png">
+  <link rel="stylesheet" href="../assets/font.css">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <header class="flex items-center justify-between">
+    <a class="brand" href="../"><img src="../assets/icon.png" width="38" height="38" alt="">Glide</a>
+    <a class="github" href="../#download">Mac beta ↓</a>
+  </header>
+  <main class="guide">
+    <nav aria-label="Breadcrumb"><a href="../">Glide</a> / Guides</nav>
+    <h1>Software KVM, hardware KVM or remote desktop?</h1>
+    <p>Choose based on where you want to see the second computer. If both screens are in front of you, Glide can share input. If you have one monitor, a hardware KVM can switch the video signal. If the other screen is out of sight, remote desktop can show it in a window.</p>
+    <h2>Two Macs, both screens visible</h2>
+    <p>With a MacBook beside a Mac mini connected to its own display, you can leave both desktops visible while switching control. Glide forwards mouse and keyboard input over your local network. It can also synchronize copied text. The public Mac beta supports up to three computers and needs no account.</p>
+    <p>People often call this a software KVM. More precisely, Glide shares keyboard and mouse control. It does not carry video. <a href="../share-mouse-keyboard-two-macs/">Set up two Macs with Glide</a>.</p>
+    <h2>Two computers, one monitor</h2>
+    <p>KVM stands for keyboard, video and mouse. A hardware KVM switches the monitor and input devices between computers. For a desk with a single display, check the video connectors, resolution and refresh rate supported by the switch. <a href="https://www.belkin.com/support-article/?articleNum=337478">Belkin explains the difference between KM and KVM switches</a>.</p>
+    <h2>A computer in another room</h2>
+    <p>Use remote desktop when you need to see what happens on the other computer. For example, <a href="https://support.apple.com/en-us/guide/mac-help/mh11848/mac">Mac screen sharing</a> lets you view and control a Mac over the network. Glide requires you to see the destination display yourself.</p>
+    <h2>What happens without Internet?</h2>
+    <p>Glide can pair computers, switch input and share clipboard text while the local network is working, even when the Internet connection is down. GitHub hosts new releases. A paired computer that already has a verified update can relay it locally. See the <a href="https://github.com/TunaDev0/glide-app">project documentation</a> for implementation details.</p>
+    <a class="ts-button" href="../#download">Get the macOS beta</a>
+    <p class="fine">macOS 12+ · Apple Silicon and Intel · Ad-hoc signed, not notarized</p>
+  </main>
+</body>
+</html>
