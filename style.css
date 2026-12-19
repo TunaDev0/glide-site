@@ -165,3 +165,15 @@ h1{font-size:min(8vw,12vh,125px)}
 .guide li::marker{color:var(--mint)}
 .guide .fine,.guide nav{font-size:15px}
 .guide .ts-button{margin:28px 0 14px}
+
+.platform-buttons{display:flex;justify-content:center;flex-wrap:wrap;gap:12px}
+.platform-buttons .ts-button{justify-content:center;min-width:260px}
+.windows-download{background:#12272a;color:#e3fff8;border:1px solid #74d9c7;box-shadow:none}
+.install .download-links+h3{margin-top:36px}
+.install>p{margin:12px 0 18px}
+.note{padding:0 12px;text-wrap:balance}
+@media(max-width:600px){
+  .platform-buttons{flex-direction:column;align-items:center}
+  .platform-buttons .ts-button{padding:14px 18px}
+  .install .ts-button{padding:14px;font-size:16px}
+}
